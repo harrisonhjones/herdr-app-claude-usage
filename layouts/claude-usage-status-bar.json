@@ -1,5 +1,5 @@
 {
-  "_comment": "Status bar row with the Claude usage chip beside your existing status mod. Replace 'workspace-status' with your current status bar mod. For a standalone full-width bar, use a single block with content { \"mod\": \"claude-usage\" } instead.",
+  "_comment": "Status bar row with the Claude usage chip beside your existing status mod. Replace 'your-status-mod' with your current status bar mod. For a standalone full-width bar, use a single block with content { \"mod\": \"claude-usage\" } instead.",
   "id": "status",
   "type": "row",
   "size": {
@@ -11,7 +11,7 @@
       "id": "status-main",
       "type": "block",
       "content": {
-        "mod": "workspace-status"
+        "mod": "your-status-mod"
       },
       "size": {
         "weight": 1
