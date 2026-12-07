@@ -9,7 +9,7 @@ A [herdr-app](https://herdr.dev/) mod that shows your Claude plan usage (5-hour 
 ## What it does
 
 - Status bar chip, e.g. `✱ 5h 2% · 7d 0%`, refreshed every 3 minutes. Percentages turn amber at 80% and red at 95%; the icon follows the worst limit (including per-model weekly limits that aren't shown).
-- Click the chip for a popup: plan, every limit with a progress bar and reset time, extra-usage spend if enabled, manual refresh.
+- Click the chip for a popup: plan, every limit with a progress bar and reset time, extra-usage spend if enabled, and manual refresh.
 - **Configure** (in the popup): toggle the 5-hour usage / 5-hour reset countdown / weekly usage / weekly reset countdown segments, and optionally set the Claude config folder (default `~/.claude`).
 
 ## How usage is read
