@@ -1,0 +1,6 @@
+# herdr-app generated type files — rewritten on every start, not ours to track
+mods/claude-usage/gpui-kit.d.ts
+mods/claude-usage/jsconfig.json
+
+# Dependencies
+node_modules/
