@@ -1,0 +1,35 @@
+{
+  "_comment": "Status bar row with the Claude usage chip beside your existing status mod. Replace 'your-status-mod' with your current status bar mod. For a standalone full-width bar, use a single block with content { \"mod\": \"claude-usage\" } instead.",
+  "id": "status",
+  "type": "row",
+  "size": {
+    "px": 28
+  },
+  "resizable": false,
+  "children": [
+    {
+      "id": "status-main",
+      "type": "block",
+      "content": {
+        "mod": "your-status-mod"
+      },
+      "size": {
+        "weight": 1
+      }
+    },
+    {
+      "id": "status-claude",
+      "type": "block",
+      "content": {
+        "mod": "claude-usage",
+        "props": {
+          "chip": true,
+          "hint": true
+        }
+      },
+      "size": {
+        "px": 125
+      }
+    }
+  ]
+}
