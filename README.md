@@ -14,7 +14,7 @@ A [herdr-app](https://herdr.dev/) mod that shows your Claude plan usage (5-hour 
 
 ## How usage is read
 
-Same source as herdr-claude-usage: `GET https://api.anthropic.com/api/oauth/usage` with Claude Code's own OAuth token (`~/.claude/.credentials.json`, or the Keychain on macOS). Nothing to paste or set up. The token is read for each fetch, sent only to api.anthropic.com, and never stored in shared state or shown. If the sign-in has expired, open Claude Code once to refresh it. No transcript scanning, cost estimates or forecasts.
+Same source as [herdr-claude-usage](https://github.com/cunderw/herdr-claude-usage): `GET https://api.anthropic.com/api/oauth/usage` with Claude Code's own OAuth token (`~/.claude/.credentials.json`, or the Keychain on macOS). Nothing to paste or set up. The token is read for each fetch, sent only to api.anthropic.com, and never stored in shared state or shown. If the sign-in has expired, open Claude Code once to refresh it. No transcript scanning, cost estimates or forecasts.
 
 ## Requirements
 
